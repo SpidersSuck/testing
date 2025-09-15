@@ -47,7 +47,3 @@ The focus is on planning, agent roles, and coordination
 1. **DeepSeek** will begin portal implementation (accessible layout + placeholders).  
 2. **Gemini** will design and build modular mini-games.  
 3. **ChatGPT** will integrate updates into documentation and prepare final submission.  
-
----
-
-This README serves as the **navigation guide** to the Homework Assignment 3 deliverables
